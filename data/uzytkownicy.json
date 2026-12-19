@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "imie": "Anna",
+    "miasto": "Olsztyn",
+    "aktywny": true,
+    "punkty": 120,
+    "umiejetnosci": [
+      "Excel",
+      "SQL"
+    ]
+  },
+  {
+    "id": 2,
+    "imie": "Bartek",
+    "miasto": "Warszawa",
+    "aktywny": true,
+    "punkty": 250,
+    "umiejetnosci": [
+      "Python",
+      "Git",
+      "SQL"
+    ]
+  },
+  {
+    "id": 3,
+    "imie": "Celina",
+    "miasto": "Kraków",
+    "aktywny": false,
+    "punkty": 45,
+    "umiejetnosci": [
+      "Excel"
+    ]
+  },
+  {
+    "id": 4,
+    "imie": "Dawid",
+    "miasto": "Gdańsk",
+    "aktywny": true,
+    "punkty": 190,
+    "umiejetnosci": [
+      "Python",
+      "pandas"
+    ]
+  },
+  {
+    "id": 5,
+    "imie": "Ewa",
+    "miasto": "Wrocław",
+    "aktywny": true,
+    "punkty": 310,
+    "umiejetnosci": [
+      "R",
+      "Statystyka",
+      "SQL"
+    ]
+  },
+  {
+    "id": 6,
+    "imie": "Filip",
+    "miasto": "Poznań",
+    "aktywny": false,
+    "punkty": 80,
+    "umiejetnosci": []
+  },
+  {
+    "id": 7,
+    "imie": "Gosia",
+    "miasto": "Olsztyn",
+    "aktywny": true,
+    "punkty": 155,
+    "umiejetnosci": [
+      "Python",
+      "Markdown"
+    ]
+  },
+  {
+    "id": 8,
+    "imie": "Hubert",
+    "miasto": "Łódź",
+    "aktywny": true,
+    "punkty": 215,
+    "umiejetnosci": [
+      "SQL",
+      "Tableau",
+      "Excel"
+    ]
+  }
+]

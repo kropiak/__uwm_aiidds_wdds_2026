@@ -1,0 +1,7 @@
+2025-05-01 08:12:03 | INFO | Uruchomiono import danych z zamowienia_sklep.csv
+2025-05-01 08:12:04 | INFO | Wczytano 180 rekordow
+2025-05-01 08:12:05 | WARNING | Brak wartosci w kolumnie 'ocena' (wiersz 14)
+2025-05-01 08:12:06 | ERROR | Nieprawidlowy format daty w pliku tymczasowym
+2025-05-01 08:12:07 | INFO | Wykryto 3 zduplikowane zamowienia
+2025-05-01 08:12:09 | WARNING | Niespojna wielkosc liter w kolumnie 'miasto'
+2025-05-01 08:12:10 | INFO | Zapisano raport koncowy

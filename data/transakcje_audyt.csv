@@ -1,0 +1,251 @@
+id_transakcji,data_transakcji,miasto,kategoria,kanal_sprzedazy,kwota_pln,rabat_proc,czas_dostawy_dni,ocena_klienta
+TRX-2192,2025-04-30,Gdańsk,Dom,Sklep WWW,295.33,10.0,6.0,
+TRX-2173,2025-06-18,Warszawa,Dom,Aplikacja,241.35,0.0,6.0,4.0
+TRX-2238,2025-02-11,Kraków,Elektronika,Sklep WWW,757.6,20.0,3.0,4.0
+TRX-2066,2025-05-25,POZNAŃ,Sport,Marketplace,218.2,0.0,,2.0
+TRX-2232,2025-01-06,WARSZAWA,Elektronika,Marketplace,525.51,15.0,4.0,3.0
+TRX-2152,2025-04-23,Kraków,Książki,Aplikacja,133.1,15.0,2.0,
+TRX-2072,2025-06-21,Olsztyn,Dom,Sklep WWW,367.64,0.0,1.0,5.0
+TRX-2006,2025-03-26,Poznań,Sport,Marketplace,-89.9,,2.0,4.0
+TRX-2007,2025-01-15,Warszawa,Książki,Sklep WWW,98.56,15.0,3.0,2.0
+TRX-2124,2025-03-01,Olsztyn,Elektronika,Aplikacja,466.7,0.0,2.0,
+TRX-2189,2025-04-16,Olsztyn,Elektronika,Sklep WWW,566.39,0.0,1.0,3.0
+TRX-2216,2025-06-05,,Książki,Sklep WWW,105.82,20.0,1.0,4.0
+TRX-2130,2025-06-13,Wrocław,Książki,Sklep WWW,58.64,0.0,2.0,5.0
+TRX-2167,2025-01-16,Poznań,Książki,Aplikacja,100.44,5.0,5.0,
+TRX-2025,2025-02-21,Poznań,Elektronika,Sklep WWW,187.77,10.0,2.0,5.0
+TRX-2101,2025-03-23,Kraków,Dom,Sklep WWW,216.54,0.0,3.0,5.0
+TRX-2240,2025-04-04,Kraków,Sport,Aplikacja,282.18,0.0,5.0,3.0
+TRX-2107,2025-05-15,Warszawa,Książki,Marketplace,121.02,0.0,6.0,3.0
+TRX-2005,2025-03-08,Olsztyn,Elektronika,Aplikacja,763.3,0.0,5.0,5.0
+TRX-2218,2025-04-24,Gdańsk,Książki,Sklep WWW,60.31,0.0,1.0,1.0
+TRX-2152,2025-04-23,Kraków,Książki,Aplikacja,133.1,15.0,2.0,
+TRX-2209,2025-01-27,  poznań ,Książki,Sklep WWW,78.84,10.0,3.0,5.0
+TRX-2172,2025-04-20,Wrocław,Książki,Aplikacja,84.65,10.0,3.0,
+TRX-2053,2025-01-30,Olsztyn,książki ,Marketplace,100.99,15.0,3.0,
+TRX-2035,2025-03-25,Wrocław,Elektronika,Sklep WWW,779.78,0.0,6.0,5.0
+TRX-2013,2025-05-08,Olsztyn,Książki,Aplikacja,91.91,0.0,2.0,2.0
+TRX-2089,2025-03-19,Olsztyn,Książki,Sklep WWW,113.61,0.0,1.0,
+TRX-2105,2025-03-06,Gdańsk,Dom,Sklep WWW,5418.28,0.0,4.0,3.0
+TRX-2043,2025-01-17,Gdańsk,Sport,Sklep WWW,260.77,5.0,1.0,4.0
+TRX-2241,2025-06-28,  kraków ,Elektronika,Marketplace,651.89,15.0,6.0,3.0
+TRX-2156,2025-06-21,Kraków,Elektronika,Marketplace,241.72,15.0,2.0,2.0
+TRX-2150,2025-06-10,Poznań,Elektronika,Sklep WWW,561.44,5.0,2.0,3.0
+TRX-2176,2025-04-19,Gdańsk,Elektronika,Aplikacja,516.31,0.0,1.0,5.0
+TRX-2204,2025-01-25, Poznań  ,Dom,Marketplace,118.24,0.0,1.0,2.0
+TRX-2187,2025-02-14,Wrocław,Dom,Aplikacja,76.27,0.0,4.0,5.0
+TRX-2038,2025-02-20,Warszawa,Elektronika,Sklep WWW,5316.7,20.0,1.0,5.0
+TRX-2148,2025-06-23,Kraków,książki ,Marketplace,101.86,,1.0,5.0
+TRX-2170,2025-01-03,Warszawa,Dom,Sklep WWW,247.68,5.0,3.0,2.0
+TRX-2190,2025-04-26,  kraków ,Elektronika,Marketplace,643.59,10.0,,4.0
+TRX-2147,2025-04-05,Wrocław,Elektronika,Sklep WWW,710.44,5.0,,4.0
+TRX-2045,2025-02-19,Gdańsk,Elektronika,Sklep WWW,469.81,20.0,26.0,4.0
+TRX-2219,2025-06-21,Olsztyn,Książki,Aplikacja,65.92,20.0,3.0,4.0
+TRX-2081,2025-03-15,Kraków,Sport,Aplikacja,253.3,5.0,6.0,3.0
+TRX-2186,2025-06-20,KRAKÓW,Sport,Sklep WWW,364.67,10.0,4.0,3.0
+TRX-2016,2025-02-02,,  SPORT,Aplikacja,219.74,10.0,2.0,5.0
+TRX-2095,2025-04-24,Gdańsk,Elektronika,Aplikacja,277.39,,3.0,5.0
+TRX-2087,2025-01-20,Gdańsk,elektronika ,Aplikacja,619.23,,21.0,1.0
+TRX-2116,2025-03-17,WARSZAWA,Elektronika,Marketplace,5371.69,10.0,4.0,5.0
+TRX-2100,2025-04-10,Poznań,Dom,Sklep WWW,113.01,0.0,5.0,3.0
+TRX-2047,2025-05-31,Wrocław,Elektronika,Marketplace,785.0,5.0,6.0,5.0
+TRX-2057,2025-03-01,Kraków,elektronika ,Aplikacja,850.07,5.0,4.0,
+TRX-2194,2025-04-09,Gdańsk,Książki,Sklep WWW,59.86,0.0,6.0,4.0
+TRX-2220,2025-02-28,Warszawa,Książki,Sklep WWW,133.75,0.0,1.0,
+TRX-2108,2025-03-31,Kraków,Sport,Sklep WWW,281.09,0.0,6.0,
+TRX-2229,2025-03-27,Gdańsk,Sport,Sklep WWW,239.75,10.0,1.0,4.0
+TRX-2077,2025-03-17,Kraków,Elektronika,Aplikacja,518.98,0.0,25.0,5.0
+TRX-2168,2025-01-17,Gdańsk,Dom,Aplikacja,297.82,0.0,2.0,4.0
+TRX-2197,2025-06-29,Kraków,Dom,Aplikacja,252.65,,2.0,5.0
+TRX-2234,2025-01-16,Wrocław,Elektronika,Aplikacja,738.15,10.0,34.0,5.0
+TRX-2121,2025-06-08,Kraków,Książki,Marketplace,86.28,20.0,1.0,4.0
+TRX-2129,2025-02-01,Kraków,Elektronika,Sklep WWW,306.67,,3.0,4.0
+TRX-2179,2025-04-14,Wrocław,Sport,Aplikacja,321.83,15.0,2.0,3.0
+TRX-2032,2025-05-30,Gdańsk,Sport,Aplikacja,428.35,0.0,1.0,4.0
+TRX-2203,2025-03-27,Kraków,Sport,Marketplace,411.72,5.0,4.0,
+TRX-2137,2025-05-07,Warszawa,Książki,Sklep WWW,25.0,10.0,6.0,5.0
+TRX-2019,2025-01-18,Kraków,Sport,Sklep WWW,312.23,5.0,34.0,4.0
+TRX-2182,2025-06-16,Wrocław,Elektronika,Marketplace,737.63,0.0,5.0,3.0
+TRX-2120,2025-05-24,Warszawa,Sport,Aplikacja,333.05,10.0,4.0,3.0
+TRX-2182,2025-06-16,Wrocław,Elektronika,Marketplace,737.63,0.0,5.0,3.0
+TRX-2119,2025-01-08,Warszawa,Dom,Marketplace,79.04,0.0,5.0,5.0
+TRX-2055,2025-03-28,Kraków,Elektronika,Marketplace,729.72,10.0,3.0,3.0
+TRX-2142,2025-04-13,  olsztyn ,Dom,Marketplace,-145.5,20.0,5.0,5.0
+TRX-2239,2025-06-19,WROCŁAW,Dom,Sklep WWW,151.13,5.0,1.0,4.0
+TRX-2213,2025-02-21,Warszawa,Sport,Marketplace,451.73,20.0,6.0,4.0
+TRX-2134,2025-01-11, Gdańsk  ,Sport,Marketplace,271.53,0.0,4.0,4.0
+TRX-2242,2025-04-30,Wrocław,Sport,Aplikacja,325.62,,3.0,5.0
+TRX-2031,2025-04-27,Warszawa,  DOM,Marketplace,273.21,10.0,4.0,3.0
+TRX-2235,2025-06-17,Warszawa,Sport,Aplikacja,366.74,20.0,2.0,5.0
+TRX-2132,2025-06-29,Wrocław,Elektronika,Sklep WWW,490.01,15.0,5.0,5.0
+TRX-2012,2025-05-24,Poznań,Sport,Aplikacja,399.47,10.0,4.0,5.0
+TRX-2007,2025-01-15,Warszawa,Książki,Sklep WWW,98.56,15.0,3.0,2.0
+TRX-2188,2025-05-23,Poznań,dom ,Aplikacja,292.81,0.0,6.0,
+TRX-2103,2025-01-07,Olsztyn,Dom,Aplikacja,291.96,,4.0,2.0
+TRX-2061,2025-06-24, Wrocław  ,Sport,Sklep WWW,378.19,5.0,1.0,4.0
+TRX-2058,2025-03-20,Olsztyn,Książki,Aplikacja,41.71,0.0,5.0,2.0
+TRX-2083,2025-03-16,  warszawa ,Sport,Sklep WWW,3809.36,15.0,4.0,3.0
+TRX-2122,2025-04-05,Olsztyn,Książki,Marketplace,87.92,20.0,1.0,5.0
+TRX-2085,2025-01-15,Warszawa,Sport,Marketplace,221.99,10.0,3.0,
+TRX-2054,2025-02-05,Wrocław,Książki,Marketplace,91.82,0.0,5.0,5.0
+TRX-2155,2025-01-20,Gdańsk,Sport,Aplikacja,383.14,15.0,4.0,5.0
+TRX-2167,2025-01-16,Poznań,Książki,Aplikacja,100.44,5.0,5.0,
+TRX-2127,2025-02-24,Olsztyn,Elektronika,Aplikacja,561.54,0.0,5.0,3.0
+TRX-2171,2025-06-03,Poznań,Dom,Aplikacja,117.77,20.0,2.0,4.0
+TRX-2046,2025-05-01,Olsztyn,Książki,Marketplace,93.05,0.0,2.0,4.0
+TRX-2082,2025-05-06,Warszawa,Elektronika,Marketplace,669.85,,2.0,
+TRX-2042,2025-04-06,Olsztyn,Elektronika,Marketplace,856.01,20.0,3.0,1.0
+TRX-2024,2025-06-16,Warszawa,Książki,Marketplace,102.52,10.0,3.0,5.0
+TRX-2217,2025-03-07,Gdańsk,Dom,Aplikacja,343.8,0.0,3.0,4.0
+TRX-2145,2025-02-04,Olsztyn,Elektronika,Marketplace,705.02,,6.0,2.0
+TRX-2115,2025-06-19,Poznań,  DOM,Sklep WWW,214.52,0.0,1.0,2.0
+TRX-2231,2025-03-02,Warszawa,Sport,Sklep WWW,393.09,0.0,5.0,3.0
+TRX-2144,2025-03-17,Warszawa,Sport,Aplikacja,377.29,10.0,1.0,5.0
+TRX-2224,2025-03-03,,Sport,Marketplace,231.63,0.0,6.0,3.0
+TRX-2154,2025-01-30,Kraków,dom ,Marketplace,393.52,5.0,3.0,4.0
+TRX-2111,2025-01-07,Wrocław,Elektronika,Aplikacja,776.71,5.0,3.0,5.0
+TRX-2126,2025-04-01,Wrocław,Dom,Aplikacja,168.21,0.0,6.0,4.0
+TRX-2051,2025-06-29,Gdańsk,Dom,Sklep WWW,363.16,0.0,,5.0
+TRX-2094,2025-04-15,Poznań,Elektronika,Aplikacja,623.13,5.0,2.0,5.0
+TRX-2163,2025-01-19,Gdańsk,Sport,Marketplace,443.73,15.0,3.0,5.0
+TRX-2040,2025-02-10,Warszawa,Sport,Sklep WWW,215.48,,2.0,5.0
+TRX-2060,2025-02-24,Gdańsk,Sport,Marketplace,182.13,10.0,,
+TRX-2091,2025-04-08,Gdańsk,Sport,Marketplace,124.52,0.0,4.0,5.0
+TRX-2226,2025-05-02,,Dom,Marketplace,339.73,15.0,4.0,3.0
+TRX-2151,2025-06-23,Warszawa,Książki,Sklep WWW,97.82,10.0,1.0,5.0
+TRX-2175,2025-04-11,Olsztyn,Dom,Marketplace,152.6,0.0,5.0,4.0
+TRX-2200,2025-04-19,Warszawa,Książki,Sklep WWW,75.0,0.0,6.0,
+TRX-2139,2025-05-14,Warszawa,Sport,Sklep WWW,229.99,10.0,2.0,4.0
+TRX-2088,2025-05-07,Poznań,  KSIĄŻKI,Aplikacja,136.85,5.0,5.0,4.0
+TRX-2010,2025-03-06,  wrocław ,  KSIĄŻKI,Marketplace,90.48,0.0,4.0,5.0
+TRX-2075,2025-04-18,Warszawa,Dom,Sklep WWW,94.61,0.0,1.0,5.0
+TRX-2092,2025-03-31,Warszawa,elektronika ,Aplikacja,536.54,10.0,5.0,3.0
+TRX-2169,2025-03-07,Wrocław,Sport,Aplikacja,162.04,5.0,1.0,
+TRX-2118,2025-01-01,Warszawa,Dom,Marketplace,190.41,,1.0,5.0
+TRX-2063,2025-06-19,Warszawa,  KSIĄŻKI,Marketplace,167.93,10.0,5.0,3.0
+TRX-2221,2025-01-06,Gdańsk,Książki,Aplikacja,120.69,15.0,3.0,3.0
+TRX-2211,2025-03-02,Gdańsk,Książki,Sklep WWW,83.95,15.0,5.0,
+TRX-2237,2025-03-18,  olsztyn ,Dom,Aplikacja,203.95,0.0,2.0,3.0
+TRX-2123,2025-05-17,Poznań,Dom,Aplikacja,259.8,5.0,1.0,4.0
+TRX-2181,2025-02-24,Olsztyn,Dom,Aplikacja,228.12,10.0,2.0,3.0
+TRX-2011,2025-05-31,Kraków,Sport,Aplikacja,140.88,5.0,4.0,4.0
+TRX-2064,2025-06-08,Warszawa,Elektronika,Marketplace,594.69,20.0,6.0,3.0
+TRX-2223,2025-04-19,Gdańsk,Sport,Aplikacja,331.07,10.0,3.0,4.0
+TRX-2214,2025-04-20,Kraków,Sport,Sklep WWW,453.66,15.0,3.0,4.0
+TRX-2164,2025-05-02,Poznań,Książki,Sklep WWW,134.72,10.0,3.0,
+TRX-2017,2025-06-05,Gdańsk,Książki,Marketplace,63.71,0.0,3.0,3.0
+TRX-2073,2025-05-24,Olsztyn,Sport,Sklep WWW,365.0,0.0,1.0,5.0
+TRX-2128,2025-01-17,Gdańsk,Elektronika,Aplikacja,534.97,0.0,5.0,5.0
+TRX-2159,2025-01-07,POZNAŃ,Dom,Aplikacja,136.3,0.0,1.0,5.0
+TRX-2178,2025-04-13, Kraków  ,Dom,Marketplace,142.13,5.0,1.0,4.0
+TRX-2125,2025-05-12,Kraków,Elektronika,Aplikacja,609.98,0.0,5.0,
+TRX-2001,2025-06-04,Wrocław,Książki,Aplikacja,92.03,,1.0,3.0
+TRX-2099,2025-06-26, Kraków  ,  ELEKTRONIKA,Aplikacja,771.64,10.0,5.0,
+TRX-2191,2025-01-15,Wrocław,Książki,Aplikacja,120.09,20.0,,2.0
+TRX-2093,2025-03-27,,Dom,Aplikacja,302.4,,5.0,4.0
+TRX-2196,2025-06-16,Kraków,Dom,Aplikacja,250.71,5.0,6.0,4.0
+TRX-2133,2025-03-05,Wrocław,Książki,Aplikacja,102.78,10.0,6.0,
+TRX-2212,2025-01-13,Warszawa,Dom,Aplikacja,344.07,20.0,1.0,4.0
+TRX-2174,2025-03-30,Kraków,  SPORT,Aplikacja,137.34,5.0,6.0,2.0
+TRX-2098,2025-05-13,Wrocław,Sport,Marketplace,265.68,10.0,37.0,
+TRX-2201,2025-05-13,Wrocław,Książki,Sklep WWW,55.59,0.0,3.0,5.0
+TRX-2009,2025-04-27,  olsztyn ,Sport,Aplikacja,169.66,15.0,5.0,
+TRX-2084,2025-02-26,Wrocław,Sport,Aplikacja,433.25,0.0,4.0,3.0
+TRX-2086,2025-02-17,Gdańsk,Elektronika,Sklep WWW,470.68,0.0,3.0,4.0
+TRX-2114,2025-04-15,Wrocław,Dom,Aplikacja,252.65,10.0,6.0,4.0
+TRX-2014,2025-06-13,Poznań,Elektronika,Sklep WWW,557.1,,1.0,1.0
+TRX-2146,2025-05-21,Kraków,Dom,Aplikacja,211.84,0.0,3.0,4.0
+TRX-2034,2025-03-23,Warszawa,Sport,Sklep WWW,371.52,0.0,2.0,
+TRX-2022,2025-06-25,,Elektronika,Sklep WWW,534.8,15.0,3.0,4.0
+TRX-2109,2025-06-04,Gdańsk,Książki,Marketplace,115.34,0.0,1.0,4.0
+TRX-2104,2025-03-09,Kraków,Dom,Aplikacja,240.9,0.0,2.0,3.0
+TRX-2076,2025-03-20,Kraków,Książki,Sklep WWW,103.74,20.0,2.0,5.0
+TRX-2199,2025-05-19, Warszawa  ,Elektronika,Sklep WWW,501.81,10.0,1.0,
+TRX-2070,2025-03-04,Olsztyn,Elektronika,Sklep WWW,543.56,5.0,2.0,5.0
+TRX-2090,2025-02-11,Warszawa,  ELEKTRONIKA,Aplikacja,800.13,0.0,4.0,3.0
+TRX-2003,2025-01-05,Warszawa,Dom,Sklep WWW,192.35,0.0,,5.0
+TRX-2020,2025-02-23,Kraków,Sport,Aplikacja,348.59,0.0,1.0,3.0
+TRX-2068,2025-04-20,Gdańsk,Sport,Aplikacja,369.3,5.0,6.0,1.0
+TRX-2222,2025-04-29,Kraków,Elektronika,Sklep WWW,720.01,,1.0,
+TRX-2052,2025-03-08,Warszawa,Sport,Marketplace,304.11,15.0,3.0,5.0
+TRX-2161,2025-06-27,  gdańsk ,Elektronika,Aplikacja,801.22,5.0,4.0,5.0
+TRX-2079,2025-01-01,Kraków,Dom,Aplikacja,354.34,0.0,1.0,5.0
+TRX-2177,2025-03-26,Gdańsk,Elektronika,Aplikacja,925.66,,2.0,5.0
+TRX-2044,2025-03-19,WARSZAWA,Dom,Aplikacja,166.52,10.0,2.0,1.0
+TRX-2143,2025-04-20,Warszawa,  SPORT,Sklep WWW,305.64,0.0,34.0,5.0
+TRX-2065,2025-06-23,Olsztyn,Sport,Sklep WWW,426.08,10.0,1.0,4.0
+TRX-2067,2025-04-06,Poznań,Elektronika,Marketplace,611.41,0.0,1.0,4.0
+TRX-2227,2025-05-29,Warszawa,Elektronika,Aplikacja,753.25,0.0,4.0,4.0
+TRX-2210,2025-05-19,Gdańsk,Dom,Sklep WWW,157.83,20.0,3.0,4.0
+TRX-2165,2025-01-11,Poznań,Książki,Aplikacja,93.31,0.0,5.0,5.0
+TRX-2062,2025-02-07,Warszawa,Książki,Sklep WWW,44.37,10.0,1.0,3.0
+TRX-2021,2025-01-30, Olsztyn  ,Dom,Aplikacja,239.8,15.0,3.0,3.0
+TRX-2184,2025-02-04,Warszawa,Elektronika,Sklep WWW,648.12,,6.0,
+TRX-2195,2025-05-23,Warszawa,Elektronika,Sklep WWW,651.65,10.0,1.0,4.0
+TRX-2230,2025-02-20,Poznań,Elektronika,Sklep WWW,563.54,20.0,6.0,
+TRX-2015,2025-05-11,Warszawa,Sport,Sklep WWW,303.98,10.0,,2.0
+TRX-2141,2025-03-10,Warszawa,Dom,Aplikacja,194.88,5.0,4.0,5.0
+TRX-2215,2025-04-18,Olsztyn,Dom,Marketplace,317.99,20.0,6.0,3.0
+TRX-2140,2025-02-26,  poznań ,Książki,Aplikacja,90.2,0.0,5.0,3.0
+TRX-2076,2025-03-20,Kraków,Książki,Sklep WWW,103.74,20.0,2.0,5.0
+TRX-2080,2025-02-27,  wrocław ,Sport,Aplikacja,421.1,10.0,5.0,5.0
+TRX-2023,2025-05-12,Warszawa,Dom,Aplikacja,180.09,5.0,4.0,4.0
+TRX-2059,2025-05-01,Kraków,Elektronika,Sklep WWW,435.19,0.0,2.0,5.0
+TRX-2102,2025-04-23,Warszawa,Sport,Sklep WWW,393.98,0.0,6.0,4.0
+TRX-2110,2025-03-27, Warszawa  ,Elektronika,Sklep WWW,246.07,0.0,2.0,2.0
+TRX-2033,2025-04-29,Gdańsk,Elektronika,Aplikacja,799.54,20.0,4.0,3.0
+TRX-2233,2025-03-18,Olsztyn,Dom,Sklep WWW,187.56,0.0,1.0,4.0
+TRX-2074,2025-04-12,Wrocław,Sport,Sklep WWW,497.28,0.0,6.0,4.0
+TRX-2207,2025-01-25,Poznań,Dom,Marketplace,201.33,0.0,1.0,3.0
+TRX-2056,2025-04-18,Olsztyn,Książki,Aplikacja,106.14,10.0,5.0,5.0
+TRX-2160,2025-02-23,Poznań,Sport,Marketplace,355.24,10.0,6.0,4.0
+TRX-2036,2025-03-03,Gdańsk,Sport,Marketplace,474.32,0.0,2.0,4.0
+TRX-2050,2025-03-23,Poznań,Elektronika,Marketplace,248.85,0.0,3.0,4.0
+TRX-2153,2025-02-23,Poznań,Sport,Marketplace,276.89,15.0,1.0,5.0
+TRX-2138,2025-05-13,Wrocław,Książki,Aplikacja,91.3,0.0,5.0,4.0
+TRX-2166,2025-03-30,Warszawa,Sport,Marketplace,306.83,,4.0,5.0
+TRX-2037,2025-01-29,Gdańsk,Dom,Sklep WWW,291.49,5.0,2.0,4.0
+TRX-2004,2025-04-26,Wrocław,Dom,Aplikacja,134.65,0.0,4.0,4.0
+TRX-2193,2025-01-13,Wrocław,Książki,Aplikacja,115.71,,5.0,5.0
+TRX-2041,2025-06-04, Olsztyn  ,Dom,Aplikacja,418.26,15.0,2.0,5.0
+TRX-2236,2025-04-11,POZNAŃ,Elektronika,Aplikacja,468.92,,4.0,3.0
+TRX-2071,2025-03-25,Poznań,Dom,Sklep WWW,392.38,0.0,5.0,5.0
+TRX-2096,2025-02-04,Warszawa,Elektronika,Sklep WWW,756.14,0.0,1.0,3.0
+TRX-2106,2025-03-18,Olsztyn,Sport,Sklep WWW,287.81,10.0,3.0,5.0
+TRX-2228,2025-01-24,Kraków,Elektronika,Sklep WWW,400.72,,4.0,5.0
+TRX-2158,2025-01-05,Gdańsk,dom ,Aplikacja,309.86,0.0,2.0,5.0
+TRX-2208,2025-03-14,Gdańsk,Książki,Marketplace,108.12,,1.0,4.0
+TRX-2048,2025-01-03,,Elektronika,Aplikacja,382.33,,5.0,3.0
+TRX-2239,2025-06-19,WROCŁAW,Dom,Sklep WWW,151.13,5.0,1.0,4.0
+TRX-2202,2025-05-28,Kraków,Dom,Aplikacja,234.87,0.0,4.0,3.0
+TRX-2018,2025-04-29,Olsztyn,Dom,Marketplace,98.61,0.0,2.0,4.0
+TRX-2061,2025-06-24, Wrocław  ,Sport,Sklep WWW,378.19,5.0,1.0,4.0
+TRX-2113,2025-05-25,Wrocław,Sport,Aplikacja,357.47,20.0,,4.0
+TRX-2069,2025-02-07,Olsztyn,Dom,Aplikacja,199.96,0.0,1.0,2.0
+TRX-2026,2025-04-26,Gdańsk,Elektronika,Sklep WWW,403.29,0.0,5.0,5.0
+TRX-2039,2025-01-27,Warszawa,Sport,Sklep WWW,405.5,10.0,1.0,4.0
+TRX-2049,2025-03-26,Wrocław,Dom,Aplikacja,334.96,5.0,1.0,4.0
+TRX-2162,2025-02-20,Warszawa,elektronika ,Sklep WWW,5458.27,0.0,1.0,5.0
+TRX-2149,2025-06-21,Kraków,Dom,Sklep WWW,170.07,5.0,6.0,2.0
+TRX-2112,2025-05-03,Warszawa,książki ,Aplikacja,168.25,5.0,5.0,3.0
+TRX-2136,2025-03-06,Olsztyn,Dom,Marketplace,225.25,5.0,,4.0
+TRX-2097,2025-01-29,Olsztyn,książki ,Sklep WWW,105.36,,3.0,3.0
+TRX-2008,2025-03-09,WARSZAWA,Dom,Marketplace,63.0,0.0,,4.0
+TRX-2225,2025-04-12,,Dom,Sklep WWW,168.19,10.0,1.0,4.0
+TRX-2028,2025-05-17,Wrocław,Elektronika,Marketplace,498.64,5.0,4.0,4.0
+TRX-2206,2025-04-22,Gdańsk,Dom,Sklep WWW,44.72,10.0,1.0,3.0
+TRX-2183,2025-02-01,Kraków,Dom,Marketplace,286.39,0.0,1.0,4.0
+TRX-2131,2025-03-22,Gdańsk,Elektronika,Sklep WWW,485.2,0.0,4.0,5.0
+TRX-2029,2025-01-22,Warszawa,Elektronika,Aplikacja,614.87,5.0,5.0,1.0
+TRX-2205,2025-05-23,GDAŃSK,Sport,Marketplace,6589.25,10.0,6.0,5.0
+TRX-2198,2025-02-12,Poznań,Elektronika,Aplikacja,788.02,0.0,1.0,2.0
+TRX-2180,2025-06-11,Wrocław,Sport,Sklep WWW,225.11,0.0,3.0,3.0
+TRX-2157,2025-02-18,Olsztyn,Elektronika,Marketplace,414.31,5.0,2.0,
+TRX-2117,2025-05-25,Wrocław,  SPORT,Aplikacja,248.23,0.0,6.0,1.0
+TRX-2030,2025-04-04,Gdańsk,Książki,Marketplace,89.23,,3.0,5.0
+TRX-2021,2025-01-30, Olsztyn  ,Dom,Aplikacja,239.8,15.0,3.0,3.0
+TRX-2078,2025-06-12,Gdańsk,Elektronika,Aplikacja,807.8,20.0,6.0,4.0
+TRX-2185,2025-02-16,Warszawa,Dom,Aplikacja,4051.26,15.0,1.0,4.0
+TRX-2027,2025-04-20,Olsztyn,Dom,Aplikacja,204.03,0.0,5.0,2.0
+TRX-2135,2025-02-16,  warszawa ,Sport,Sklep WWW,305.14,5.0,6.0,4.0
+TRX-2002,2025-02-02,Poznań,Dom,Marketplace,95.83,0.0,,2.0

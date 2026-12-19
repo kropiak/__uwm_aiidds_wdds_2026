@@ -2,7 +2,7 @@
 
 **Prowadzący:** dr inż. Krzysztof Ropiak (`krzysztof.ropiak@uwm.edu.pl`)  
 **Wymiar zajęć:** 30 godzin dydaktycznych  
-**Środowisko techniczne:** Python **3.14**, `uv`, Visual Studio Code (+ rozszerzenia *Python* oraz *Jupyter*), Git, `pandas >= 3.0`, `matplotlib`, `seaborn`.
+**Środowisko techniczne:** Python **3.14**, `uv`, Visual Studio Code (+ rozszerzenia *Python* oraz *Jupyter*), Git, `numpy`, `pandas >= 3.0`, `matplotlib`, `seaborn`.
 
 ---
 
@@ -27,12 +27,10 @@
 | **Moduł 2** | `modules/02_typy_danych_i_operatory/` | Operatory (arytmetyczne, przypisania, porównania, logiczne, tożsamości, przynależności, bitowe, `:=`), typy liczbowe (`int`, `float`, `Decimal`), typ `str` (indeksowanie, *slicing*, metody) oraz formatowanie napisów (f-stringi, sekwencje sterujące, Unicode) |
 | **Moduł 3** | `modules/03_kolekcje/` | Struktury danych: `list`, `dict`, `tuple`, `set` oraz sekwencja `range` (mutowalność, operacje *in-place*, rozpakowywanie, operacje mnogościowe, alokacja pamięci i złożoność) |
 | **Moduł 4** | `modules/04_warunki_i_petle/` | Instrukcje warunkowe `if/elif/else`, dopasowanie wzorców `match/case` (PEP 622/634), pętle `for` oraz `while`, `enumerate`, `zip`, `break`, `continue`, standardowe wejście/wyjście (`input`, `sys.stdin`/`stdout`) |
-| **Moduł 5** | `modules/05_funkcje_comprehensions_moduly/` | Wyrażenia *comprehensions* (`list`, `dict`, `set`), definiowanie własnych funkcji (`def`, argumenty pozycyjne, domyślne, nazwane, `*args`, `**kwargs`, zasięg LEGB, docstringi), tworzenie własnych modułów `.py` i pakietów (`__init__.py`, `__all__`) |
-| **Moduł 6** | `modules/06_pliki_i_wyjatki/` | Obsługa plików tekstowych (`open`, menedżer kontekstu `with`, kodowania znaków, `pathlib.Path`), hierarchia i obsługa wyjątków (`try/except/else/finally`), serializacja `json` oraz pliki `csv` (`reader`, `writer`, `DictReader`, `DictWriter`) |
-| **Moduł 7** | `modules/07_programowanie_obiektowe/` | Klasa i obiekt, klasa bazowa `object`, `isinstance`/`issubclass`, konstruktor `__init__`, atrybuty i metody, dziedziczenie i `super()`, przesłanianie metod, metody specjalne (`__str__`, `__repr__`, `__eq__`, `__mul__`, `__getitem__` z obsługą `slice`), kompozycja obiektów, `@property`, `@dataclass` |
-| **Moduł 8** | `modules/08_pandas_podstawy/` | Podstawy analizy danych w `pandas >= 3.0`: `Series`, `DataFrame`, mechanizm *Copy-on-Write*, wczytywanie i inspekcja danych, selekcja (`loc`, `iloc`, maski logiczne, `isin`), czyszczenie braków i duplikatów, grupowanie `groupby` |
-| **Moduł 9** | `modules/09_wizualizacja_wstep/` | Zasygnalizowanie możliwości wizualizacji danych w `matplotlib` (`Figure`, `Axes`, `savefig`) oraz `seaborn` (`histplot`, `boxplot`, `scatterplot`, `countplot`) |
-| **Projekt** | `modules/10_projekt_eda/` | Wymagania i szablon zaliczeniowego mini-projektu EDA (realizowanego poza godzinami zajęć) |
+| **Moduł 5** | `modules/05_funkcje_wyjatki_i_pliki/` | Wyrażenia *comprehensions* (`list`, `dict`, `set`), podstawy tworzenia funkcji (`def`, `return`, argumenty pozycyjne, domyślne, nazwane, `*args`, zasięg zmiennych, docstringi i *type hinting*), podstawy obsługi wyjątków (`try/except/else/finally`, `raise`) oraz podstawy obsługi plików tekstowych (`pathlib.Path`, `with open(..., encoding="utf-8")`; w sekcji dla chętnych `csv` i `json`) |
+| **Moduł 6** | `modules/06_numpy/` | Wprowadzenie do `numpy`: motywacja i architektura pod spodem (C, OpenBLAS, ciągły bufor pamięci, SIMD, porównanie z `list` i `array.array`), inicjalizacja tablic `ndarray`, operacje na tablicach 1D/2D/3D (osie, *broadcasting*, `@`), benchmarki wydajnościowe, kopie i widoki |
+| **Moduł 7** | `modules/07_pandas_podstawy/` | Podstawy analizy danych w `pandas >= 3.0`: `Series`, `DataFrame`, mechanizm *Copy-on-Write*, wczytywanie i inspekcja danych, selekcja (`loc`, `iloc`, maski logiczne, `isin`), czyszczenie braków i duplikatów, grupowanie `groupby` oraz proste wykresy bezpośrednio w `pandas` (`.plot()`) zestawione z odpowiednikami w czystym `matplotlib` (`Figure`, `Axes`) |
+| **Projekt** | `modules/08_projekt_eda/` | Zaliczeniowy mini-projekt (*Data Quality Checker* — audyt jakości danych na `data/transakcje_audyt.csv`, funkcje z docstringami i *type hintami*, obsługa wyjątków, wykrywanie wartości odstających metodą IQR w `NumPy`, czyszczenie w `pandas 3.x`, raport JSON/Markdown i wykresy przed/po w `pandas` i `matplotlib`) |
 
 ---
 
@@ -41,8 +39,9 @@
 1. **Oficjalna dokumentacja Python 3.14:** [https://docs.python.org/3.14/](https://docs.python.org/3.14/)
 2. **Indeks dokumentów PEP (Python Enhancement Proposals):** [https://peps.python.org/](https://peps.python.org/)
 3. **Dokumentacja narzędzia `uv`:** [https://docs.astral.sh/uv/](https://docs.astral.sh/uv/)
-4. **Dokumentacja `pandas` (3.x):** [https://pandas.pydata.org/docs/](https://pandas.pydata.org/docs/)
-5. **Dokumentacja `matplotlib` oraz `seaborn`:** [https://matplotlib.org/stable/](https://matplotlib.org/stable/), [https://seaborn.pydata.org/](https://seaborn.pydata.org/)
-6. **Pro Git (S. Chacon, B. Straub):** [https://git-scm.com/book/pl/v2](https://git-scm.com/book/pl/v2)
-7. **Mark Lutz**, *Python. Wprowadzenie (Learning Python)*, Helion / O'Reilly.
-8. **Real Python Tutorials:** [https://realpython.com/](https://realpython.com/)
+4. **Dokumentacja `numpy` (2.x):** [https://numpy.org/doc/stable/](https://numpy.org/doc/stable/)
+5. **Dokumentacja `pandas` (3.x):** [https://pandas.pydata.org/docs/](https://pandas.pydata.org/docs/)
+6. **Dokumentacja `matplotlib` oraz `seaborn`:** [https://matplotlib.org/stable/](https://matplotlib.org/stable/), [https://seaborn.pydata.org/](https://seaborn.pydata.org/)
+7. **Pro Git (S. Chacon, B. Straub):** [https://git-scm.com/book/pl/v2](https://git-scm.com/book/pl/v2)
+8. **Mark Lutz**, *Python. Wprowadzenie (Learning Python)*, Helion / O'Reilly.
+9. **Real Python Tutorials:** [https://realpython.com/](https://realpython.com/)

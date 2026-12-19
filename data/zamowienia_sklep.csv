@@ -1,0 +1,181 @@
+id_zamowienia,data,miasto,kategoria,produkt,ilosc,cena_jednostkowa_pln,rabat_proc,ocena,metoda_platnosci
+ZAM-1001,2025-03-16,Kraków,Elektronika,Słuchawki bezprzewodowe,1,299.0,10,5,BLIK
+ZAM-1002,2025-01-12,Warszawa,Dom,Kubek termiczny,1,65.0,0,1,Karta
+ZAM-1003,2025-04-29,Poznań,Dom,Kubek termiczny,1,65.0,15,5,Karta
+ZAM-1004,2025-03-17,Kraków,Dom,Dzbanek filtrujący,1,85.0,10,3,Za pobraniem
+ZAM-1005,2025-04-03,Poznań,Elektronika,Mysz ergonomiczna,1,149.0,0,4,BLIK
+ZAM-1006,2025-05-26,Gdańsk,Dom,Kubek termiczny,2,65.0,5,5,Karta
+ZAM-1007,2025-06-23,Kraków,Elektronika,Słuchawki bezprzewodowe,2,299.0,,5,BLIK
+ZAM-1008,2025-05-01,Olsztyn,Dom,Dzbanek filtrujący,2,85.0,0,4,Przelew
+ZAM-1009,2025-06-16,Kraków,Elektronika,Kamerka internetowa HD,1,229.0,0,4,Przelew
+ZAM-1010,2025-01-19,Kraków,Książki,Algorytmy bez tajemnic,2,79.0,10,4,BLIK
+ZAM-1011,2025-02-28,Olsztyn,Książki,Algorytmy bez tajemnic,1,79.0,15,5,Karta
+ZAM-1012,2025-03-09,Olsztyn,Biuro,Notatnik A4 kropki,1,29.0,0,5,Za pobraniem
+ZAM-1013,2025-02-09,Poznań,Biuro,Notatnik A4 kropki,1,29.0,10,5,Karta
+ZAM-1014,2025-06-06,Warszawa,Książki,Wizualizacja danych,1,95.0,5,4,Przelew
+ZAM-1015,2025-06-28,Poznań,Elektronika,Słuchawki bezprzewodowe,2,299.0,10,4,Przelew
+ZAM-1016,2025-05-01,Warszawa,Dom,Kubek termiczny,3,65.0,15,4,Karta
+ZAM-1017,2025-06-17,Poznań,Elektronika,Mysz ergonomiczna,1,149.0,0,5,BLIK
+ZAM-1018,2025-01-09,Warszawa,Biuro,Organizer na kable,3,45.0,15,5,Przelew
+ZAM-1019,2025-03-07,Poznań,Książki,Python w analizie danych,3,89.0,0,4,BLIK
+ZAM-1020,2025-06-22,Wrocław,Książki,Statystyka dla każdego,3,69.0,0,5,Za pobraniem
+ZAM-1021,2025-03-25,Wrocław,Książki,Statystyka dla każdego,4,69.0,5,4,Za pobraniem
+ZAM-1022,2025-03-03,Warszawa,Elektronika,Klawiatura mechaniczna,1,389.0,5,4,Karta
+ZAM-1023,2025-06-15,Warszawa,Elektronika,Słuchawki bezprzewodowe,1,299.0,,5,BLIK
+ZAM-1024,2025-06-25,  wrocław ,Książki,Algorytmy bez tajemnic,1,79.0,0,,Za pobraniem
+ZAM-1025,2025-04-19,Kraków,Książki,Wizualizacja danych,1,95.0,5,4,Za pobraniem
+ZAM-1026,2025-01-18,Olsztyn,Dom,Termometr pokojowy,2,49.0,5,2,Przelew
+ZAM-1027,2025-02-23,Kraków,Elektronika,Klawiatura mechaniczna,1,389.0,0,3,Za pobraniem
+ZAM-1028,2025-04-28,Łódź,Książki,Python w analizie danych,2,89.0,5,2,BLIK
+ZAM-1029,2025-02-16,Wrocław,Elektronika,Klawiatura mechaniczna,1,389.0,0,4,BLIK
+ZAM-1030,2025-01-05,Wrocław,Książki,Wizualizacja danych,1,95.0,10,4,Za pobraniem
+ZAM-1031,2025-02-22,Gdańsk,Dom,Kubek termiczny,1,65.0,0,5,BLIK
+ZAM-1032,2025-01-17,Poznań,Biuro,Podstawka pod laptopa,1,129.0,,5,BLIK
+ZAM-1033,2025-01-22,Poznań,Elektronika,Klawiatura mechaniczna,1,389.0,15,4,Karta
+ZAM-1034,2025-01-25,Wrocław,Elektronika,Kamerka internetowa HD,2,229.0,5,4,Przelew
+ZAM-1035,2025-03-07,Gdańsk,Książki,Algorytmy bez tajemnic,1,79.0,5,4,Przelew
+ZAM-1036,2025-05-02,Poznań,Elektronika,Słuchawki bezprzewodowe,4,299.0,,2,Karta
+ZAM-1037,2025-04-04,Warszawa,Biuro,Notatnik A4 kropki,3,29.0,0,3,Przelew
+ZAM-1038,2025-03-22,Olsztyn,Elektronika,Kamerka internetowa HD,1,229.0,15,4,BLIK
+ZAM-1039,2025-03-18,Poznań,Książki,Algorytmy bez tajemnic,1,79.0,0,5,Przelew
+ZAM-1040,2025-01-18,Warszawa,Dom,Dzbanek filtrujący,1,85.0,10,2,Przelew
+ZAM-1041,2025-02-15,Olsztyn,Książki,Algorytmy bez tajemnic,1,79.0,10,5,BLIK
+ZAM-1042,2025-05-24,Warszawa,Elektronika,Klawiatura mechaniczna,2,389.0,5,3,Karta
+ZAM-1043,2025-04-08,Łódź,Elektronika,Mysz ergonomiczna,4,149.0,0,4,Karta
+ZAM-1044,2025-05-28,Łódź,Elektronika,Mysz ergonomiczna,1,149.0,5,3,Karta
+ZAM-1045,2025-04-20,Warszawa,Książki,Statystyka dla każdego,1,69.0,,5,Za pobraniem
+ZAM-1046,2025-02-14,Łódź,Książki,Algorytmy bez tajemnic,2,79.0,0,2,Za pobraniem
+ZAM-1047,2025-05-02,Gdańsk,Książki,Statystyka dla każdego,1,69.0,10,4,BLIK
+ZAM-1048,2025-03-30,Gdańsk,Książki,Wizualizacja danych,2,95.0,,4,Za pobraniem
+ZAM-1049,2025-02-03,Gdańsk,Biuro,Podstawka pod laptopa,1,129.0,,4,BLIK
+ZAM-1050,2025-03-26,Wrocław,Dom,Dzbanek filtrujący,1,85.0,0,4,Karta
+ZAM-1051,2025-04-26,Warszawa,Biuro,Podstawka pod laptopa,1,129.0,10,5,Karta
+ZAM-1052,2025-01-22,Olsztyn,Biuro,Organizer na kable,3,45.0,5,5,BLIK
+ZAM-1053,2025-06-24,Wrocław,Biuro,Lampka biurkowa LED,1,159.0,5,5,Karta
+ZAM-1054,2025-04-12,Olsztyn,Dom,Termometr pokojowy,2,49.0,0,5,Za pobraniem
+ZAM-1055,2025-03-19,Kraków,Elektronika,Mysz ergonomiczna,1,149.0,5,5,Za pobraniem
+ZAM-1056,2025-06-26,Kraków,Dom,Dzbanek filtrujący,1,85.0,10,,Karta
+ZAM-1057,2025-05-16,Olsztyn,Elektronika,Mysz ergonomiczna,1,149.0,0,5,Karta
+ZAM-1058,2025-02-24,Kraków,Biuro,Notatnik A4 kropki,1,29.0,0,4,BLIK
+ZAM-1059,2025-06-15,Poznań,Dom,Dzbanek filtrujący,1,85.0,5,4,Karta
+ZAM-1060,2025-02-01,Łódź,Książki,Python w analizie danych,1,89.0,0,,Za pobraniem
+ZAM-1061,2025-03-09,Łódź,Elektronika,Kamerka internetowa HD,1,229.0,0,4,Przelew
+ZAM-1062,2025-05-14,Wrocław,Dom,Termometr pokojowy,2,49.0,0,,Za pobraniem
+ZAM-1063,2025-03-09,Łódź,Dom,Dzbanek filtrujący,1,85.0,10,5,Karta
+ZAM-1064,2025-01-24,Olsztyn,Biuro,Organizer na kable,1,45.0,0,4,BLIK
+ZAM-1065,2025-03-05,Wrocław,Książki,Statystyka dla każdego,2,69.0,10,2,Za pobraniem
+ZAM-1066,2025-04-21,Warszawa,Biuro,Organizer na kable,1,45.0,0,,BLIK
+ZAM-1067,2025-01-06,Gdańsk,Dom,Dzbanek filtrujący,1,85.0,0,,Za pobraniem
+ZAM-1068,2025-03-02,Gdańsk,Książki,Wizualizacja danych,1,95.0,0,4,Za pobraniem
+ZAM-1069,2025-02-06,Poznań,Książki,Wizualizacja danych,1,95.0,,5,BLIK
+ZAM-1070,2025-02-08,Łódź,Elektronika,Powerbank 20000mAh,1,119.0,0,4,Karta
+ZAM-1071,2025-04-01,Łódź,Dom,Dzbanek filtrujący,3,85.0,0,,Za pobraniem
+ZAM-1072,2025-05-05,Warszawa,Biuro,Podstawka pod laptopa,2,129.0,0,,Karta
+ZAM-1073,2025-01-12,Kraków,Elektronika,Słuchawki bezprzewodowe,1,299.0,0,3,Karta
+ZAM-1074,2025-02-03,Poznań,Dom,Termometr pokojowy,3,49.0,0,4,Przelew
+ZAM-1075,2025-02-15,Gdańsk,Książki,Python w analizie danych,1,89.0,0,4,Za pobraniem
+ZAM-1076,2025-02-24,Warszawa,Dom,Termometr pokojowy,1,49.0,10,4,Przelew
+ZAM-1077,2025-01-15,Gdańsk,Elektronika,Kamerka internetowa HD,1,229.0,5,2,Przelew
+ZAM-1078,2025-05-10,Warszawa,Elektronika,Powerbank 20000mAh,1,119.0,0,,Za pobraniem
+ZAM-1079,2025-02-19,Olsztyn,Książki,Wizualizacja danych,1,95.0,5,5,Za pobraniem
+ZAM-1080,2025-06-05,Gdańsk,Dom,Dzbanek filtrujący,1,85.0,0,,Przelew
+ZAM-1081,2025-05-03,Poznań,Dom,Kubek termiczny,1,65.0,0,1,Przelew
+ZAM-1082,2025-02-28,Gdańsk,Książki,Wizualizacja danych,2,95.0,0,,Przelew
+ZAM-1083,2025-02-22,Warszawa,Elektronika,Kamerka internetowa HD,1,229.0,0,5,Karta
+ZAM-1084,2025-05-10,Wrocław,Dom,Termometr pokojowy,2,49.0,0,4,Karta
+ZAM-1085,2025-05-06,Poznań,Biuro,Lampka biurkowa LED,1,159.0,0,5,Przelew
+ZAM-1086,2025-03-15,Gdańsk,Biuro,Organizer na kable,1,45.0,0,3,BLIK
+ZAM-1087,2025-03-01,Olsztyn,Książki,Statystyka dla każdego,1,69.0,10,,Przelew
+ZAM-1088,2025-03-21,Kraków,Elektronika,Klawiatura mechaniczna,1,389.0,0,5,Karta
+ZAM-1089,2025-01-18,Poznań,Biuro,Podstawka pod laptopa,1,129.0,,5,Za pobraniem
+ZAM-1090,2025-05-31,Gdańsk,Elektronika,Słuchawki bezprzewodowe,1,299.0,0,3,BLIK
+ZAM-1091,2025-02-03,  łódź ,Biuro,Organizer na kable,1,45.0,0,5,BLIK
+ZAM-1092,2025-05-29,Gdańsk,Książki,Statystyka dla każdego,1,69.0,0,5,Za pobraniem
+ZAM-1093,2025-04-30,Wrocław,Książki,Wizualizacja danych,1,95.0,5,4,BLIK
+ZAM-1094,2025-06-14,Kraków,Elektronika,Klawiatura mechaniczna,1,389.0,0,4,BLIK
+ZAM-1095,2025-04-19,Wrocław,Książki,Python w analizie danych,2,89.0,0,2,Przelew
+ZAM-1096,2025-01-23,Olsztyn,Biuro,Organizer na kable,1,45.0,0,5,Karta
+ZAM-1097,2025-05-24,Kraków,Dom,Kubek termiczny,1,65.0,,5,BLIK
+ZAM-1098,2025-03-24,Poznań,Elektronika,Klawiatura mechaniczna,2,389.0,5,4,BLIK
+ZAM-1099,2025-03-23,Olsztyn,Dom,Termometr pokojowy,1,49.0,0,5,Za pobraniem
+ZAM-1100,2025-01-15,Wrocław,Elektronika,Kamerka internetowa HD,2,229.0,5,1,Karta
+ZAM-1101,2025-06-01,Warszawa,Elektronika,Mysz ergonomiczna,2,149.0,0,5,Za pobraniem
+ZAM-1102,2025-06-03,Wrocław,Biuro,Notatnik A4 kropki,1,29.0,0,3,Przelew
+ZAM-1103,2025-03-28,Olsztyn,Dom,Dzbanek filtrujący,1,85.0,0,4,Za pobraniem
+ZAM-1104,2025-05-25,Warszawa,Biuro,Organizer na kable,1,45.0,0,4,Za pobraniem
+ZAM-1105,2025-05-03,Wrocław,Elektronika,Kamerka internetowa HD,1,229.0,0,5,Za pobraniem
+ZAM-1106,2025-02-26,Gdańsk,Dom,Kubek termiczny,1,65.0,,4,Za pobraniem
+ZAM-1107,2025-06-15,Poznań,Elektronika,Słuchawki bezprzewodowe,2,299.0,10,4,BLIK
+ZAM-1108,2025-03-03,Łódź,Dom,Kubek termiczny,3,65.0,0,3,Karta
+ZAM-1109,2025-03-20,Poznań,Dom,Termometr pokojowy,2,49.0,0,4,Za pobraniem
+ZAM-1110,2025-05-26,Kraków,Książki,Wizualizacja danych,1,95.0,,5,Karta
+ZAM-1111,2025-04-21,Gdańsk,Elektronika,Mysz ergonomiczna,3,149.0,0,5,Przelew
+ZAM-1112,2025-02-12,Wrocław,Biuro,Organizer na kable,1,45.0,0,5,Za pobraniem
+ZAM-1113,2025-02-22,Olsztyn,Dom,Dzbanek filtrujący,1,85.0,0,5,Za pobraniem
+ZAM-1114,2025-05-06,Olsztyn,Elektronika,Mysz ergonomiczna,3,149.0,0,,Karta
+ZAM-1115,2025-02-06,Poznań,Dom,Kubek termiczny,4,65.0,0,3,Za pobraniem
+ZAM-1116,2025-05-01,Warszawa,Elektronika,Kamerka internetowa HD,2,229.0,0,5,Karta
+ZAM-1117,2025-03-13,Gdańsk,Elektronika,Powerbank 20000mAh,1,119.0,0,3,Przelew
+ZAM-1118,2025-06-14,Olsztyn,Dom,Dzbanek filtrujący,3,85.0,0,5,BLIK
+ZAM-1119,2025-03-04,Olsztyn,Książki,Algorytmy bez tajemnic,1,79.0,,5,BLIK
+ZAM-1120,2025-07-01,Gdańsk,Dom,Kubek termiczny,3,65.0,0,5,Przelew
+ZAM-1121,2025-04-25,Kraków,Biuro,Lampka biurkowa LED,1,159.0,0,5,Karta
+ZAM-1122,2025-01-25,Poznań,Książki,Statystyka dla każdego,3,69.0,5,4,Karta
+ZAM-1123,2025-06-17,Gdańsk,Książki,Wizualizacja danych,1,95.0,5,,Za pobraniem
+ZAM-1124,2025-01-23,Wrocław,Biuro,Notatnik A4 kropki,3,29.0,,4,Za pobraniem
+ZAM-1125,2025-03-23,Kraków,Biuro,Organizer na kable,4,45.0,15,3,Za pobraniem
+ZAM-1126,2025-07-03,Gdańsk,Biuro,Lampka biurkowa LED,1,159.0,10,4,BLIK
+ZAM-1127,2025-05-12,Łódź,Elektronika,Kamerka internetowa HD,3,229.0,0,5,Przelew
+ZAM-1128,2025-06-12,Gdańsk,Książki,Statystyka dla każdego,2,69.0,10,5,Karta
+ZAM-1129,2025-03-25,Łódź,Elektronika,Słuchawki bezprzewodowe,1,299.0,5,5,BLIK
+ZAM-1130,2025-04-21,Kraków,Biuro,Lampka biurkowa LED,1,159.0,10,5,Przelew
+ZAM-1131,2025-03-11,Łódź,Biuro,Notatnik A4 kropki,3,29.0,,4,Przelew
+ZAM-1132,2025-01-24,Kraków,Elektronika,Powerbank 20000mAh,2,119.0,0,5,Za pobraniem
+ZAM-1133,2025-04-16,Warszawa,Biuro,Podstawka pod laptopa,1,129.0,0,4,Przelew
+ZAM-1134,2025-04-10,Warszawa,Dom,Termometr pokojowy,2,49.0,0,5,Przelew
+ZAM-1135,2025-06-16,Łódź,Książki,Python w analizie danych,1,89.0,10,5,BLIK
+ZAM-1136,2025-01-14,Gdańsk,Książki,Python w analizie danych,4,89.0,0,4,Karta
+ZAM-1137,2025-04-09,Olsztyn,Dom,Dzbanek filtrujący,3,85.0,5,5,Karta
+ZAM-1138,2025-01-30,Łódź,Dom,Termometr pokojowy,1,49.0,0,,BLIK
+ZAM-1139,2025-04-28,Wrocław,Biuro,Notatnik A4 kropki,3,29.0,15,3,Przelew
+ZAM-1140,2025-04-16,Gdańsk,Biuro,Podstawka pod laptopa,1,129.0,0,5,Za pobraniem
+ZAM-1141,2025-06-18,Olsztyn,Elektronika,Klawiatura mechaniczna,1,389.0,0,5,Karta
+ZAM-1142,2025-01-22,Łódź,Książki,Statystyka dla każdego,2,69.0,0,4,Karta
+ZAM-1143,2025-06-06,Warszawa,Biuro,Notatnik A4 kropki,1,29.0,,,Przelew
+ZAM-1144,2025-06-23,Łódź,Książki,Python w analizie danych,1,89.0,0,5,Karta
+ZAM-1145,2025-02-18,Gdańsk,Biuro,Podstawka pod laptopa,1,129.0,10,5,BLIK
+ZAM-1146,2025-04-07,Poznań,Dom,Dzbanek filtrujący,1,85.0,0,4,BLIK
+ZAM-1147,2025-06-18,Warszawa,Biuro,Organizer na kable,1,45.0,0,4,BLIK
+ZAM-1148,2025-04-28,Warszawa,Dom,Termometr pokojowy,3,49.0,0,3,Karta
+ZAM-1149,2025-04-12,Poznań,Biuro,Lampka biurkowa LED,1,159.0,0,5,BLIK
+ZAM-1150,2025-03-01,Wrocław,Elektronika,Kamerka internetowa HD,1,229.0,0,4,Za pobraniem
+ZAM-1151,2025-01-29,Gdańsk,Dom,Dzbanek filtrujący,1,85.0,5,4,Karta
+ZAM-1152,2025-01-28,Łódź,Dom,Kubek termiczny,1,65.0,0,5,Przelew
+ZAM-1153,2025-06-04,Poznań,Książki,Python w analizie danych,1,89.0,5,4,Za pobraniem
+ZAM-1154,2025-06-07,Gdańsk,Elektronika,Mysz ergonomiczna,1,149.0,5,4,Za pobraniem
+ZAM-1155,2025-04-04,Łódź,Książki,Python w analizie danych,1,89.0,0,4,Karta
+ZAM-1156,2025-06-13,Poznań,Dom,Termometr pokojowy,2,49.0,5,5,Przelew
+ZAM-1157,2025-03-15,Olsztyn,Elektronika,Klawiatura mechaniczna,2,389.0,,4,Karta
+ZAM-1158,2025-01-22,Kraków,Książki,Wizualizacja danych,2,95.0,,3,Karta
+ZAM-1159,2025-05-01,Gdańsk,Dom,Dzbanek filtrujący,1,85.0,0,4,BLIK
+ZAM-1160,2025-02-14,Łódź,Elektronika,Klawiatura mechaniczna,1,389.0,5,4,Za pobraniem
+ZAM-1161,2025-04-28,Wrocław,Dom,Termometr pokojowy,1,49.0,10,3,Za pobraniem
+ZAM-1162,2025-06-27,Olsztyn,Elektronika,Mysz ergonomiczna,1,149.0,0,4,Karta
+ZAM-1163,2025-01-19,Warszawa,Dom,Termometr pokojowy,1,49.0,,5,Przelew
+ZAM-1164,2025-02-04,Warszawa,Biuro,Lampka biurkowa LED,1,159.0,0,3,Karta
+ZAM-1165,2025-04-16,Łódź,Biuro,Podstawka pod laptopa,2,129.0,0,4,BLIK
+ZAM-1166,2025-05-31,Wrocław,Biuro,Organizer na kable,2,45.0,0,3,BLIK
+ZAM-1167,2025-06-12,Wrocław,Biuro,Notatnik A4 kropki,2,29.0,,3,BLIK
+ZAM-1168,2025-06-04,Wrocław,Książki,Wizualizacja danych,1,95.0,0,4,Przelew
+ZAM-1169,2025-02-17,Warszawa,Książki,Algorytmy bez tajemnic,1,79.0,0,5,Przelew
+ZAM-1170,2025-03-06,Warszawa,Biuro,Notatnik A4 kropki,1,29.0,0,5,BLIK
+ZAM-1171,2025-05-03,Łódź,Książki,Wizualizacja danych,1,95.0,5,5,Przelew
+ZAM-1172,2025-04-27,Warszawa,Biuro,Notatnik A4 kropki,1,29.0,5,5,BLIK
+ZAM-1173,2025-03-25,Wrocław,Biuro,Podstawka pod laptopa,1,129.0,0,5,BLIK
+ZAM-1174,2025-06-06,Poznań,Elektronika,Kamerka internetowa HD,1,229.0,5,,BLIK
+ZAM-1175,2025-06-20,Kraków,Dom,Termometr pokojowy,1,49.0,0,3,BLIK
+ZAM-1176,2025-04-02,Olsztyn,Dom,Kubek termiczny,1,65.0,5,2,Za pobraniem
+ZAM-1177,2025-05-18,Poznań,Dom,Termometr pokojowy,1,49.0,0,4,Za pobraniem
+ZAM-1006,2025-05-26,Gdańsk,Dom,Kubek termiczny,2,65.0,5,5,Karta
+ZAM-1043,2025-04-08,Łódź,Elektronika,Mysz ergonomiczna,4,149.0,0,4,Karta
+ZAM-1111,2025-04-21,Gdańsk,Elektronika,Mysz ergonomiczna,3,149.0,0,5,Przelew
